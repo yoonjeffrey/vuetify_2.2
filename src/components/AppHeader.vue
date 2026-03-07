@@ -1,5 +1,5 @@
 <script setup>
-// AppHeader - Componente de encabezado con logo y título usando Vuetify
+// AppHeader - Componente de encabezado con logo, título y navegación usando Vuetify
 </script>
 
 <template>
@@ -16,6 +16,11 @@
     </v-app-bar-title>
 
     <v-spacer />
+
+    <!-- Navegación -->
+    <v-btn to="/" variant="text" prepend-icon="mdi-home">Inicio</v-btn>
+    <v-btn to="/about" variant="text" prepend-icon="mdi-information">About</v-btn>
+    <v-btn to="/perros" variant="text" prepend-icon="mdi-dog">Perros</v-btn>
 
     <v-btn icon="mdi-github" variant="text" href="https://github.com/yoonjeffrey/vuetify_2.2" target="_blank" />
   </v-app-bar>
